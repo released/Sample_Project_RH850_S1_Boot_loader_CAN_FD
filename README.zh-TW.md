@@ -160,3 +160,10 @@ tiny_printf("voltage=%*.*f size=%zu\r\n", 12, 3, voltage, size);
 - Formatting 在 foreground 執行，不在 ISR 或 Flash P／E 路徑執行。
 
 Format 範例與 mode table 見 [RH850 Log 指南](https://released.github.io/slide_boot_loader_for_RH850/app-development.html#rh850-runtime-log)。
+
+## 角色與啟動流程
+
+- 角色：Boot。
+- [RH850／CAN FD Boot／App 流程與平台差異](https://released.github.io/slide_boot_loader_for_RH850/architecture.html#boot-flow-rh850-can-fd)。
+- Transfer 使用自己的 programmer HEX，不進入 Flash 更新路徑。
+- Boot 與 App 維持配對的映像及 IRQ 契約。

@@ -197,3 +197,10 @@ Format in foreground code, not in an ISR or Flash P/E path.
 
 Format examples and the mode table are described in the
 [RH850 Log guide](https://released.github.io/slide_boot_loader_for_RH850/app-development.html#rh850-runtime-log).
+
+## Role and startup flow
+
+- Role: Boot.
+- [RH850 / CAN FD Boot/App flow and platform differences](https://released.github.io/slide_boot_loader_for_RH850/architecture.html#boot-flow-rh850-can-fd).
+- Transfer uses its own programmer HEX and has no Flash-update path.
+- Boot and App must retain matching image and IRQ contracts.
